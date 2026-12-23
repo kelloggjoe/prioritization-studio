@@ -28,7 +28,7 @@
         <div class="section-heading"><div><h2 id="weightsTitle">Weights</h2></div><span class="shape dot" aria-hidden="true"></span></div>
         <p class="helper">Move a slider to reflect what matters now. Weights do not need to total 100.</p>
         <div id="weightControls"></div>
-        <div class="formula"><strong>Score</strong><span>(Reach × Impact × Confidence) ÷ Effort</span><small>Each factor is adjusted by its weight.</small></div>
+        <div class="formula"><strong>Score</strong><span>Weighted reach × impact × confidence ÷ effort</span><small>Each factor is raised to its weight (100% = unchanged). Higher effort weight penalizes costly work. Compare scores under the same weights.</small></div>
       </aside>
 
       <section class="roadmap panel" aria-labelledby="roadmapTitle">
@@ -59,6 +59,6 @@
       <div class="dialog-actions"><button class="button secondary" value="cancel">Cancel</button><button class="button primary" value="default" id="saveInitiative">Add initiative</button></div>
     </form>
   </dialog>
-  <script src="app.js"></script>
+  <script src="app.js?v=2"></script>
 </body>
 </html>
